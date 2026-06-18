@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pesquisa de Habitantes</title>
+</head>
+<body>
+
+    <h2>Pesquisa de Habitantes</h2>
+
+    <form id="formPessoa">
+        <label>Idade:</label>
+        <input type="number" name="idade" min="0" required>
+            <br>
+            
+        <label>Sexo:</label>
+        <input type="radio" name="sexo" value="M" required> Masculino
+        <input type="radio" name="sexo" value="F"> Feminino
+            <br>
+
+        <label>Renda: R$</label>
+        <input type="number" name="renda" min="0" step="0.01" required>
+            <br>
+
+        <button type="submit">Registrar</button>
+    </form>
+
+    <button id="btnFinalizar">Finalizar Pesquisa</button>
+
+    <p id="info"></p>
+    <div id="resultado"></div>
+
+    <script src="q05.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Separação por Gênero e Idade</title>
+</head>
+
+<body>
+
+    <h1>Sistema de Separação por Gênero e Idade</h1>
+
+    <form id="formPessoa">
+        <label>Nome: </label>
+        <input type="text" name="nome" id="nome">
+            <br>
+
+        <label>Idade:</label>
+        <input type="number" name="idade" required>
+            <br>
+
+        <label>Sexo:</label>
+        <input type="radio" name="sexo" value="M" required> Masculino
+        <input type="radio" name="sexo" value="F"> Feminino
+            <br>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script src="q04.js"></script>
+</body>
+
+</html>
